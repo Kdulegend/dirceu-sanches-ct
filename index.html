@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dirceu Sanches — Centro de Treinamento | Salto/SP</title>
+<meta name="description" content="Centro de Treinamento Dirceu Sanches em Salto/SP: Muay Thai, Jiu-Jitsu, Submission (No-Gi), MMA, Defesa Pessoal Feminina, Condicionamento de Luta e Emagrecimento. Agende sua aula experimental.">
+<meta property="og:title" content="Dirceu Sanches — Centro de Treinamento">
+<meta property="og:description" content="Muay Thai, Jiu-Jitsu, Submission, MMA e Defesa Pessoal em Salto/SP. Agende sua aula experimental.">
+<meta property="og:image" content="img/logo.png">
+<meta name="theme-color" content="#0a0a0a">
+<link rel="icon" href="img/cobra.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500;600&family=Michroma&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0a0a0a; --bg2:#121212; --line:#242424; --tx:#ededed; --mut:#9a9a9a;
+  --red:#c62828; --red2:#e03a3a;
+  --hd:'Barlow Condensed',sans-serif; --bd:'Inter',system-ui,sans-serif; --br:'Michroma',sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--tx);font-family:var(--bd);font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1180px,92%);margin:0 auto}
+.eyebrow{font-family:var(--br);font-size:11px;letter-spacing:.32em;text-transform:uppercase;color:var(--red2)}
+h1,h2,h3{font-family:var(--hd);text-transform:uppercase;letter-spacing:.01em;line-height:1.02;font-weight:700}
+h2{font-size:clamp(36px,5vw,60px);margin:14px 0 18px}
+.lead{color:var(--mut);max-width:560px}
+.btn{display:inline-flex;align-items:center;gap:10px;font-family:var(--hd);font-weight:600;font-size:17px;letter-spacing:.1em;text-transform:uppercase;padding:15px 28px;border:1px solid var(--red);background:var(--red);color:#fff;transition:.25s}
+.btn:hover{background:var(--red2);border-color:var(--red2)}
+.btn.ghost{background:transparent;border-color:#3a3a3a;color:var(--tx)}
+.btn.ghost:hover{border-color:var(--tx)}
+.btn svg{width:18px;height:18px}
+
+/* header */
+header{position:fixed;inset:0 0 auto;z-index:50;transition:.3s;border-bottom:1px solid transparent}
+header.s{background:rgba(10,10,10,.92);backdrop-filter:blur(10px);border-color:var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:78px}
+.brand{display:flex;align-items:center;gap:12px}
+.brand img{height:40px;width:auto}
+.brand b{display:block;font-family:var(--br);font-weight:400;font-size:13px;letter-spacing:.18em}
+.brand small{display:block;font-family:var(--br);font-size:8.5px;letter-spacing:.34em;color:var(--red2);margin-top:3px}
+.menu{display:flex;gap:34px;align-items:center}
+.menu a{font-family:var(--hd);font-size:16px;letter-spacing:.14em;text-transform:uppercase;color:#cfcfcf;transition:.2s}
+.menu a:hover{color:#fff}
+.menu .btn{padding:10px 20px;font-size:15px;color:#fff}
+.tog{display:none;background:none;border:0;color:#fff;width:40px;height:40px}
+.tog span{display:block;height:2px;background:#fff;margin:7px 6px}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:center;overflow:hidden;border-bottom:1px solid var(--line)}
+.hero-img{position:absolute;right:0;top:0;bottom:0;width:52%}
+.hero-img img{width:100%;height:100%;object-fit:cover;object-position:center 15%;filter:grayscale(.25) contrast(1.05)}
+.hero-img::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--bg) 0%,rgba(10,10,10,.55) 35%,rgba(10,10,10,.1) 70%,rgba(10,10,10,.5) 100%),linear-gradient(0deg,var(--bg) 0%,transparent 30%)}
+.hero .wrap{position:relative;z-index:2;padding:130px 0 90px}
+.hero-logo{width:min(360px,80%);margin-bottom:34px;opacity:.95}
+.hero h1{font-size:clamp(40px,7.4vw,96px);max-width:700px;overflow-wrap:anywhere}
+.hero h1 em{font-style:normal;color:var(--red2)}
+.hero p{margin:22px 0 36px;max-width:500px;color:#bdbdbd;font-size:18px}
+.cta{display:flex;flex-wrap:wrap;gap:14px}
+.facts{display:flex;gap:42px;margin-top:60px;flex-wrap:wrap}
+.facts div{border-left:2px solid var(--red);padding-left:14px}
+.facts strong{display:block;font-family:var(--hd);font-size:26px;letter-spacing:.04em;text-transform:uppercase}
+.facts span{font-size:13px;color:var(--mut)}
+
+section{padding:120px 0}
+
+/* modalidades */
+.mods{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-left:1px solid var(--line);margin-top:56px}
+.mod{padding:34px 28px 38px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);position:relative;transition:.3s;min-height:230px}
+.mod:hover{background:var(--bg2)}
+.mod::before{content:"";position:absolute;left:0;top:0;width:0;height:2px;background:var(--red);transition:.35s}
+.mod:hover::before{width:100%}
+.mod i{font-style:normal;font-family:var(--br);font-size:11px;color:var(--red2);letter-spacing:.2em}
+.mod h3{font-size:28px;margin:16px 0 10px}
+.mod p{font-size:14.5px;color:var(--mut)}
+.mod.cta-card{background:var(--red);display:flex;flex-direction:column;justify-content:space-between}
+.mod.cta-card:hover{background:var(--red2)}
+.mod.cta-card::before{display:none}
+.mod.cta-card i,.mod.cta-card p{color:#fff}
+.mod.cta-card span{font-family:var(--hd);text-transform:uppercase;letter-spacing:.12em;font-weight:600}
+
+/* professor */
+.prof{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.prof-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:80px;align-items:center}
+.prof-photo{position:relative}
+.prof-photo img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:top;filter:grayscale(.2)}
+.prof-photo::after{content:"";position:absolute;inset:18px -18px -18px 18px;border:1px solid #333;z-index:-1}
+.prof-photo{z-index:0}
+.cred{list-style:none;margin-top:34px}
+.cred li{display:grid;grid-template-columns:48px 1fr;gap:6px;padding:20px 0;border-top:1px solid var(--line)}
+.cred li:last-child{border-bottom:1px solid var(--line)}
+.cred b{font-family:var(--br);font-weight:400;font-size:11px;color:var(--red2);padding-top:5px}
+.cred strong{display:block;font-family:var(--hd);font-size:22px;text-transform:uppercase;letter-spacing:.03em;line-height:1.2}
+.cred span{color:var(--mut);font-size:14.5px}
+
+/* espaço */
+.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:56px}
+.gal figure{overflow:hidden;position:relative;aspect-ratio:3/4;background:#151515}
+.gal img{width:100%;height:100%;object-fit:cover;filter:grayscale(.35) brightness(.9);transition:.6s}
+.gal figure:hover img{filter:none;transform:scale(1.04)}
+.gal figcaption{position:absolute;left:0;right:0;bottom:0;padding:40px 16px 14px;background:linear-gradient(0deg,rgba(0,0,0,.85),transparent);font-family:var(--hd);text-transform:uppercase;letter-spacing:.12em;font-size:15px}
+
+/* online */
+.online-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:70px;align-items:center}
+.online-box{border:1px solid var(--line);padding:46px}
+.checks{list-style:none;margin:28px 0 34px}
+.checks li{padding:12px 0 12px 32px;position:relative;border-bottom:1px solid var(--line);color:#cfcfcf}
+.checks li::before{content:"";position:absolute;left:0;top:21px;width:14px;height:2px;background:var(--red)}
+.online-img img{width:100%;border:1px solid var(--line)}
+
+/* contato */
+.contato{border-top:1px solid var(--line)}
+.ct-grid{display:grid;grid-template-columns:1fr 1.2fr;gap:60px;margin-top:50px}
+.ct-list{list-style:none}
+.ct-list li{padding:22px 0;border-bottom:1px solid var(--line)}
+.ct-list li:first-child{border-top:1px solid var(--line)}
+.ct-list small{display:block;font-family:var(--br);font-size:10px;letter-spacing:.28em;color:var(--mut);text-transform:uppercase;margin-bottom:6px}
+.ct-list a,.ct-list p{font-family:var(--hd);font-size:26px;text-transform:uppercase;letter-spacing:.03em}
+.ct-list a:hover{color:var(--red2)}
+.map{min-height:380px;border:1px solid var(--line);filter:grayscale(1) invert(.92) contrast(.9)}
+.map iframe{width:100%;height:100%;min-height:380px;border:0;display:block}
+
+footer{border-top:1px solid var(--line);padding:46px 0;color:var(--mut);font-size:13px}
+.ft{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+.ft img{height:46px;width:auto;opacity:.85}
+
+.wa{position:fixed;right:22px;bottom:22px;z-index:60;width:58px;height:58px;border-radius:50%;background:#1faa59;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.45);transition:.25s}
+.wa:hover{transform:scale(1.07)}
+.wa svg{width:30px;height:30px;fill:#fff}
+
+.rv{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s ease}
+.rv.on{opacity:1;transform:none}
+
+@media(max-width:980px){
+  .mods{grid-template-columns:repeat(2,1fr)}
+  .prof-grid,.online-grid,.ct-grid{grid-template-columns:1fr;gap:50px}
+  .gal{grid-template-columns:repeat(2,1fr)}
+  .prof-photo{max-width:440px}
+}
+@media(max-width:760px){
+  .menu{position:fixed;inset:78px 0 auto;flex-direction:column;gap:0;background:#0a0a0a;border-bottom:1px solid var(--line);display:none;padding:10px 0 24px}
+  .menu.open{display:flex}
+  .menu a{padding:14px 0}
+  .tog{display:block}
+  .hero-img{width:100%;opacity:.5}
+  .hero-img::after{background:linear-gradient(0deg,var(--bg) 8%,rgba(10,10,10,.5) 60%,rgba(10,10,10,.7))}
+  .hero .wrap{padding-top:120px}
+  section{padding:84px 0}
+  .mods{grid-template-columns:1fr}
+  .mod{min-height:auto}
+  .online-box{padding:30px 24px}
+  .facts{gap:26px}
+  .brand b{font-size:11px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header id="top">
+  <div class="wrap nav">
+    <a href="#inicio" class="brand" aria-label="Dirceu Sanches Centro de Treinamento">
+      <img src="img/cobra.png" alt="">
+      <span><b>DIRCEU SANCHES</b><small>Centro de Treinamento</small></span>
+    </a>
+    <button class="tog" aria-label="Abrir menu" onclick="document.querySelector('.menu').classList.toggle('open')"><span></span><span></span><span></span></button>
+    <nav class="menu" onclick="if(event.target.tagName==='A')this.classList.remove('open')">
+      <a href="#modalidades">Modalidades</a>
+      <a href="#professor">Professor</a>
+      <a href="#online">Online</a>
+      <a href="#contato">Contato</a>
+      <a class="btn" href="https://wa.me/5511943872854?text=Ol%C3%A1%2C%20Dirceu!%20Quero%20agendar%20uma%20aula%20experimental." target="_blank" rel="noopener">Aula experimental</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="inicio">
+  <div class="hero-img"><img src="img/dirceu.jpg" alt="Dirceu Sanches, instrutor de artes marciais, de braços cruzados"></div>
+  <div class="wrap">
+    <img class="hero-logo rv" src="img/logo.png" alt="Logo Dirceu Sanches">
+    <span class="eyebrow rv">Centro de Treinamento · Salto/SP</span>
+    <h1 class="rv">Técnica, disciplina<br>e <em>condicionamento</em>.</h1>
+    <p class="rv">Muay Thai, Jiu-Jitsu, Submission (No-Gi), MMA e Defesa Pessoal com o instrutor Dirceu Sanches.</p>
+    <div class="cta rv">
+      <a class="btn" href="https://wa.me/5511943872854?text=Ol%C3%A1%2C%20Dirceu!%20Quero%20agendar%20uma%20aula%20experimental." target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.2-.3.3-.1.6.1.3.6 1.1 1.4 1.8 1 .9 1.8 1.1 2.1 1.3.3.1.4.1.6-.1l.8-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.4Z"/></svg>
+        Agendar aula experimental
+      </a>
+      <a class="btn ghost" href="#modalidades">Ver modalidades</a>
+    </div>
+    <div class="facts rv">
+      <div><strong>7 modalidades</strong><span>Luta, defesa e condicionamento</span></div>
+      <div><strong>Presencial + online</strong><span>Mentoria e emagrecimento</span></div>
+      <div><strong>Salto/SP</strong><span>Av. das Bandeiras, 829</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="modalidades">
+  <div class="wrap">
+    <span class="eyebrow rv">Modalidades</span>
+    <h2 class="rv">Matricule-se nas aulas</h2>
+    <p class="lead rv">Do primeiro treino ao condicionamento de atleta. Escolha a modalidade e venha conhecer o centro de treinamento.</p>
+    <div class="mods">
+      <div class="mod rv"><i>01</i><h3>Muay Thai</h3><p>A arte das oito armas: socos, chutes, joelhadas e cotoveladas, com foco em técnica e resistência.</p></div>
+      <div class="mod rv"><i>02</i><h3>Jiu-Jitsu</h3><p>Luta de solo com alavancas, raspagens e finalizações. Controle e estratégia acima da força.</p></div>
+      <div class="mod rv"><i>03</i><h3>Submission (No-Gi)</h3><p>Grappling sem kimono, mais dinâmico e direto, com ênfase em finalizações e transições.</p></div>
+      <div class="mod rv"><i>04</i><h3>MMA</h3><p>A integração da trocação, da queda e do solo em um treino completo de luta.</p></div>
+      <div class="mod rv"><i>05</i><h3>Defesa Pessoal Feminina</h3><p>Aulas pensadas para mulheres: postura, reação e técnicas práticas para situações reais.</p></div>
+      <div class="mod rv"><i>06</i><h3>Condicionamento de Luta</h3><p>Preparação física com a intensidade e os movimentos do treino de luta.</p></div>
+      <div class="mod rv"><i>07</i><h3>Emagrecimento</h3><p>Treino orientado para quem busca perder peso com acompanhamento e constância.</p></div>
+      <a class="mod cta-card rv" href="https://wa.me/5511943872854?text=Ol%C3%A1%2C%20Dirceu!%20Quero%20saber%20sobre%20as%20modalidades%20e%20hor%C3%A1rios." target="_blank" rel="noopener"><i>AULA EXPERIMENTAL</i><p>Faça uma aula experimental e conheça o treino na prática.</p><span>Falar no WhatsApp →</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="prof" id="professor">
+  <div class="wrap prof-grid">
+    <div class="prof-photo rv"><img src="img/dirceu.jpg" alt="Retrato de Dirceu Sanches"></div>
+    <div>
+      <span class="eyebrow rv">Quem sou eu</span>
+      <h2 class="rv">Dirceu Sanches</h2>
+      <p class="lead rv">Treinador e instrutor à frente do Centro de Treinamento, com formação que une artes marciais, educação física e reabilitação.</p>
+      <ul class="cred">
+        <li class="rv"><b>01</b><div><strong>Instrutor de artes marciais</strong><span>Muay Thai, MMA, Jiu-Jitsu, Defesa Pessoal, Submission (No-Gi) e Condicionamento de Luta.</span></div></li>
+        <li class="rv"><b>02</b><div><strong>Educação Física</strong><span>Estudante do último período de Educação Física.</span></div></li>
+        <li class="rv"><b>03</b><div><strong>Eletrotermofototerapia</strong><span>Estudante de eletrotermofototerapia, um método avançado de reabilitação de lesões.</span></div></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="espaco">
+  <div class="wrap">
+    <span class="eyebrow rv">O espaço</span>
+    <h2 class="rv">Onde o treino acontece</h2>
+    <p class="lead rv">Tatame, sacos de pancada e área de treino funcional em Salto/SP.</p>
+    <div class="gal">
+      <figure class="rv"><img src="img/espaco.jpg" alt="Tatame do centro de treinamento com o painel da marca" loading="lazy"><figcaption>Tatame</figcaption></figure>
+      <figure class="rv"><img src="img/saco.jpg" alt="Aluna treinando no saco de pancada" loading="lazy"><figcaption>Trocação</figcaption></figure>
+      <figure class="rv"><img src="img/funcional.jpg" alt="Aluna fazendo treino funcional com elástico" loading="lazy"><figcaption>Condicionamento</figcaption></figure>
+      <figure class="rv"><img src="img/tatame.jpg" alt="Alunas treinando em frente à parede com o logo do centro" loading="lazy"><figcaption>Treino</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="prof" id="online">
+  <div class="wrap online-grid">
+    <div class="online-box rv">
+      <span class="eyebrow">Mentoria online</span>
+      <h2>Treine comigo<br>sem sair de casa</h2>
+      <p class="lead">Treine no conforto da sua casa com orientação e mentoria do Dirceu Sanches. Os mesmos resultados do presencial, agora no online.</p>
+      <ul class="checks">
+        <li>Orientação e acompanhamento do treinador</li>
+        <li>Foco em emagrecimento e condicionamento</li>
+        <li>Comece com uma avaliação</li>
+      </ul>
+      <a class="btn" href="https://wa.me/5511943872854?text=Ol%C3%A1%2C%20Dirceu!%20Quero%20agendar%20uma%20avalia%C3%A7%C3%A3o%20para%20a%20mentoria%20online." target="_blank" rel="noopener">Agendar avaliação</a>
+    </div>
+    <div class="online-img rv"><img src="img/online.jpg" alt="Divulgação da mentoria online do Dirceu Sanches" loading="lazy"></div>
+  </div>
+</section>
+
+<section class="contato" id="contato">
+  <div class="wrap">
+    <span class="eyebrow rv">Contato</span>
+    <h2 class="rv">Faça uma aula experimental</h2>
+    <p class="lead rv">Chame no WhatsApp para agendar sua aula experimental ou tirar dúvidas sobre modalidades e horários.</p>
+    <div class="ct-grid">
+      <ul class="ct-list rv">
+        <li><small>WhatsApp</small><a href="https://wa.me/5511943872854?text=Ol%C3%A1%2C%20Dirceu!%20Quero%20agendar%20uma%20aula%20experimental." target="_blank" rel="noopener">(11) 94387-2854</a></li>
+        <li><small>Endereço</small><a href="https://www.google.com/maps/search/?api=1&query=Av.+das+Bandeiras,+829,+Salto+-+SP" target="_blank" rel="noopener">Av. das Bandeiras, 829<br>Salto/SP</a></li>
+        <li><small>Instagram</small><a href="https://www.instagram.com/dirceu_pires_sanches/" target="_blank" rel="noopener">@dirceu_pires_sanches</a></li>
+      </ul>
+      <div class="map rv"><iframe title="Mapa: Av. das Bandeiras, 829, Salto/SP" src="https://www.google.com/maps?q=Av.+das+Bandeiras,+829,+Salto+-+SP&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap ft">
+    <img src="img/logo.png" alt="Dirceu Sanches">
+    <span>© <span id="y"></span> Dirceu Sanches — Centro de Treinamento · Salto/SP</span>
+  </div>
+</footer>
+
+<a class="wa" href="https://wa.me/5511943872854?text=Ol%C3%A1%2C%20Dirceu!%20Quero%20agendar%20uma%20aula%20experimental." target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.2-.3.3-.1.6.1.3.6 1.1 1.4 1.8 1 .9 1.8 1.1 2.1 1.3.3.1.4.1.6-.1l.8-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.4Z"/></svg>
+</a>
+
+<script>
+document.getElementById('y').textContent=new Date().getFullYear();
+const h=document.querySelector('header');
+addEventListener('scroll',()=>h.classList.toggle('s',scrollY>30),{passive:true});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach((el,i)=>{el.style.transitionDelay=(i%4)*70+'ms';io.observe(el)});
+</script>
+</body>
+</html>
